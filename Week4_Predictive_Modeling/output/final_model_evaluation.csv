@@ -1,0 +1,6 @@
+Model,MAE,RMSE,R2 Score
+Original Random Forest,13.26,17.92,-0.0266
+Previous Day,18.94,24.07,-0.8525
+Previous Week,18.97,24.32,-0.8901
+Seven Day Average,15.27,19.09,-0.1651
+Improved Random Forest,13.07,17.45,0.0143
